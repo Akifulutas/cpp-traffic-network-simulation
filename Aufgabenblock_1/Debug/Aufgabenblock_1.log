@@ -1,0 +1,10 @@
+﻿  Fahrrad.cpp
+  Fahrzeug.cpp
+  main.cpp
+C:\Users\Melih\Documents\Info Praktikum 2\Strassenverkehr\Aufgabenblock_1\main.cpp(147,23): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+C:\Users\Melih\Documents\Info Praktikum 2\Strassenverkehr\Aufgabenblock_1\main.cpp(153,22): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+C:\Users\Melih\Documents\Info Praktikum 2\Strassenverkehr\Aufgabenblock_1\main.cpp(177,21): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+C:\Users\Melih\Documents\Info Praktikum 2\Strassenverkehr\Aufgabenblock_1\main.cpp(243,21): warning C4018: "<": Konflikt zwischen "signed" und "unsigned"
+  PKW.cpp
+  Code wird generiert...
+  Aufgabenblock_1.vcxproj -> C:\Users\Melih\Documents\Info Praktikum 2\Strassenverkehr\Debug\Aufgabenblock_1.exe
